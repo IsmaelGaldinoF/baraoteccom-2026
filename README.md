@@ -6,7 +6,7 @@ Acervo dos sete projetos apresentados pelos estudantes à escola e aos convidado
 
 | Projeto | Para que serve | O que está no acervo |
 | --- | --- | --- |
-| [ZEWA](projetos/tecnologicos/zewa/README.md) | Trabalha a prevenção de incêndios, com foco no que pode ser feito antes que uma situação de risco se agrave. | Tema registrado. Detalhes da solução e materiais a receber. |
+| [ZEWA](projetos/tecnologicos/zewa/README.md) | Monitora temperatura, umidade do ar e sinais de fumaça ou gases para apoiar a prevenção de incêndios. | Guia do EcoGuard para celular e web, com diagrama de referência do ESP8266. |
 | [irrigatech](projetos/tecnologicos/irrigatech/README.md) | Irriga quando a umidade medida no solo está baixa e volta a medir entre os pulsos de água. | Firmware, diagrama e guias mobile e web. |
 | [Agrotec](projetos/tecnologicos/agrotec/README.md) | Propõe um robô que deposita sementes enquanto percorre a área de cultivo, para reduzir o trabalho de plantar uma a uma. | Modelo 3D e guias do painel web e do app de controle. |
 | [Segurança e Monitoramento Escolar](projetos/tecnologicos/seguranca-e-monitoramento-escolar/README.md) | Ajuda a equipe escolar a localizar sensores e interpretar registros de movimento e leituras associadas a fumaça e gases. | Guias do painel, do app e dos sensores. |
