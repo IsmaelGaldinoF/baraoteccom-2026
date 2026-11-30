@@ -1,34 +1,56 @@
 # Tv Barão Web
 
-Aplicação React com Vite que reúne o painel de publicação e a tela de exibição dos comunicados da escola.
+Aplicação React com Vite para gerenciar comunicados e exibi-los nas TVs da escola. O painel grava os avisos no Supabase e a tela da TV mostra o conteúdo em rotação.
 
-[Repositório original](https://github.com/gustavoluisx/projeto-tv-barao) · [Versão consultada, `a32b1ef`](https://github.com/gustavoluisx/projeto-tv-barao/tree/a32b1efc10fd8de08cb098a631ab30e2bed885c5)
+[Repositório original](https://github.com/gustavoluisx/projeto-tv-barao) · [Commit consultado](https://github.com/gustavoluisx/projeto-tv-barao/tree/a32b1efc10fd8de08cb098a631ab30e2bed885c5)
 
-## Executar em desenvolvimento
+## Telas e funções
 
-Use Node.js 24 LTS e npm.
+| Rota | O que faz |
+| --- | --- |
+| `/` | Tela de entrada com login e cadastro pelo Supabase Auth. |
+| `/panel` | Painel com sessão para publicar e excluir avisos, selecionar layout, definir duração, anexar imagem ou vídeo e atualizar o letreiro. |
+| `/tv` | Tela de exibição com relógio, letreiro e rotação de comunicados. A duração de cada aviso define o tempo em tela. A TV também recebe os comandos do aplicativo mobile. |
+
+## Como rodar
+
+Use Git, Node.js 24 LTS e npm.
 
 ```bash
 git clone https://github.com/gustavoluisx/projeto-tv-barao.git
 cd projeto-tv-barao
 git checkout a32b1efc10fd8de08cb098a631ab30e2bed885c5
+npm ci
 ```
 
-A versão consultada inicializa o cliente Supabase em `src/App.jsx`. Antes de executar, configure nesse arquivo a URL e a chave publicável de um projeto de testes. Use o mesmo ambiente no [app mobile](../mobile/README.md) para conferir a integração.
+Em `src/App.jsx`, configure a URL e a chave publicável de um projeto Supabase de testes. O painel precisa de uma conta de teste, da tabela `avisos` e do bucket `imagens-mural` configurado para as mídias dos avisos. Para usar a prévia e o controle remoto no [app mobile](../mobile/README.md), configure o mesmo Supabase nos dois componentes. As origens consultadas não incluem migrações do banco.
 
 ```bash
-npm ci
-npm run dev
+npm run dev       # Inicia o Vite
+npm run lint      # Executa a análise estática
+npm run build     # Gera dist/
+npm run preview   # Abre uma prévia de dist/ depois do build
 ```
 
-Abra a URL que o Vite indicar no terminal. No PowerShell, use `npm.cmd` se a execução de scripts estiver bloqueada.
+Abra a URL informada pelo Vite. No PowerShell, use `npm.cmd` se a execução de scripts estiver bloqueada.
 
-| Rota | Função |
+## Onde mexer no código
+
+| Caminho | Responsabilidade |
 | --- | --- |
-| `/` | Tela de login. |
-| `/panel` | Painel para publicar e gerenciar avisos. |
-| `/tv` | Tela de exibição que alterna os avisos e mostra o letreiro. |
+| `src/App.jsx` | Cliente Supabase e configuração das rotas. |
+| `src/LoginScreen.jsx` | Formulário de entrada e cadastro. |
+| `src/PanelScreen.jsx` | Publicação de avisos, mídia, letreiro e exclusão. |
+| `src/TvScreen.jsx` | Layouts, rotação, busca periódica dos avisos e sincronização com o app via Realtime. |
+| `vercel.json` | Reescrita para a entrada da aplicação ao abrir uma rota diretamente. |
 
-Use `npm run lint` para rodar a análise estática e `npm run build` para gerar o bundle. Para conferir o fluxo, abra `/tv` e publique um aviso fictício pelo painel com uma conta de testes autorizada.
+## Como verificar
+
+1. Abra `/panel` com uma conta fictícia e `/tv` em outra aba.
+2. Publique dois avisos de teste com durações diferentes. Confira a ordem de exibição e o tempo que cada aviso permanece na tela.
+3. Atualize o letreiro, teste um aviso com mídia e exclua um dos avisos de teste.
+4. Com o app conectado ao mesmo projeto, teste avançar, pausar, retomar e fixar. A TV atualiza o app sobre qual aviso está no ar.
+
+Se uma rota funcionar pela navegação mas retornar erro ao ser aberta diretamente em uma hospedagem, confira o redirecionamento das rotas para `index.html`.
 
 [Voltar ao projeto Tv Barão](../README.md)
