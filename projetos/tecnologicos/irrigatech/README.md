@@ -1,17 +1,19 @@
 # irrigatech
 
-## O que a equipe apresentou
+Projeto de monitoramento de plantas e controle de irrigação. A equipe desenvolveu um aplicativo mobile e um site. O código-fonte do aplicativo está referenciado abaixo.
 
-Aguardando o resumo da equipe.
+## Componentes
 
-## Materiais
+| Componente | Descrição | Código-fonte |
+| --- | --- | --- |
+| [Aplicativo mobile](mobile/README.md) | Painel de monitoramento, cadastro de plantas e controles de irrigação. Usa React Native, TypeScript, Expo e Supabase. | [Eli0708-bit/IrrigaTechApp](https://github.com/Eli0708-bit/IrrigaTechApp) |
+| Site | Documentação pendente. | Link a receber |
 
-Aguardando os materiais da feira.
+## Como continuar o projeto
 
-## Como executar ou montar
+1. Consulte o [guia do aplicativo](mobile/README.md) para baixar o código, preparar um ambiente de testes e verificar as funções principais.
+2. Proponha mudanças no repositório de origem do componente. Para atualizar a documentação ou incluir materiais da feira, siga o [guia de contribuição do acervo](../../../CONTRIBUTING.md).
 
-Aguardando as instruções da equipe.
+O guia do app registra o commit consultado. A confirmação da versão apresentada na feira e o envio dos materiais da apresentação ficam pendentes.
 
-## Como continuar
-
-Aguardando o registro de melhorias e próximos passos.
+[Voltar ao catálogo](../../../README.md)
