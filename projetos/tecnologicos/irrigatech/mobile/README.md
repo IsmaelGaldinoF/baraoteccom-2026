@@ -33,7 +33,7 @@ npm run web       # Abre a versão Expo do app no navegador
 npm run lint      # Executa a análise estática
 ```
 
-No PowerShell, use `npm.cmd` se a execução de scripts estiver bloqueada. O comando `npm run web` executa este mesmo app no navegador. O endereço do site separado da equipe ainda está pendente no acervo.
+No PowerShell, use `npm.cmd` se a execução de scripts estiver bloqueada. O comando `npm run web` executa este mesmo app no navegador. A equipe também mantém um [site de apresentação e demonstração](../web/README.md), com um painel alimentado por uma API simulada.
 
 ## Onde mexer no código
 
