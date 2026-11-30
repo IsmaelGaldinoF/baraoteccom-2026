@@ -9,7 +9,7 @@ Acervo dos sete projetos apresentados na feira da escola em 2026. Use o catálog
 | [ZEWA](projetos/tecnologicos/zewa/README.md) | A receber |
 | [irrigatech](projetos/tecnologicos/irrigatech/README.md) | Guias mobile e web publicados |
 | [Agrotec](projetos/tecnologicos/agrotec/README.md) | A receber |
-| [Segurança e Monitoramento Escolar](projetos/tecnologicos/seguranca-e-monitoramento-escolar/README.md) | A receber |
+| [Segurança e Monitoramento Escolar](projetos/tecnologicos/seguranca-e-monitoramento-escolar/README.md) | Guias web, mobile e sensores publicados |
 | [Tv Barão](projetos/tecnologicos/tv-barao/README.md) | Código-fonte referenciado e guias publicados |
 
 ## Projetos administrativos
