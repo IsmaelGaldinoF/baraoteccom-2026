@@ -9,7 +9,7 @@ Aplicativo React Native com TypeScript, Expo SDK 58 e Expo Router para acompanha
 | Área | Funcionalidade na versão consultada |
 | --- | --- |
 | Home | Mostra a última leitura de até três sensores de umidade e um valor de luminosidade. Permite atualizar a consulta manualmente e acompanha novas leituras pelo Supabase Realtime. |
-| Irrigação | O botão de irrigação e a opção automática mudam temporariamente o estado da interface. O acionamento físico de uma bomba está fora do fluxo implementado nesta versão. |
+| Irrigação | O botão de irrigação e a opção automática mudam temporariamente o estado da interface. O acionamento físico da bomba é feito separadamente pelo [firmware do ESP8266](../esp8266.py), com base na umidade média. |
 | Plantas | Lista os registros do app. O cadastro grava uma zona e um sensor vinculado e tenta criar uma leitura inicial de exemplo. |
 | Cadastro, login e perfil | O cadastro e a sessão do app usam armazenamento local no aparelho. Use uma conta fictícia com uma senha exclusiva para testar esse protótipo. |
 
