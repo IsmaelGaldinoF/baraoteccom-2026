@@ -2,6 +2,20 @@
 
 Projeto de robótica aplicada ao campo. No software da equipe, o protótipo aparece como **robô do Projeto Éden**. O painel web acompanha o estado do robô, e o aplicativo Ventol reúne a câmera, os indicadores e os controles de operação.
 
+## Modelo 3D do robô
+
+As quatro vistas do material da equipe mostram como o robô se conecta à semeadora e onde ficam os principais componentes.
+
+| Estrutura completa | Parte frontal |
+| --- | --- |
+| ![Vista lateral do robô com a semeadora acoplada](estrutura-completa.png) | ![Vista frontal com os encaixes do sensor ultrassônico e do ESP32-CAM](parte-frontal.png) |
+| Robô e semeadora vistos de lado. | Região de montagem do sensor ultrassônico e da câmera ESP32-CAM. |
+
+| Interior da semeadora | Reboque |
+| --- | --- |
+| ![Vista interna do conjunto circular da semeadora](semeadora.png) | ![Detalhe do braço de acoplamento e do ponto de articulação](reboque.png) |
+| Detalhe de como as peças se distribuem ao redor do eixo. | Vista dos encaixes e da articulação entre o robô e a semeadora. |
+
 ## Componentes
 
 | Componente | Função | Código-fonte |
@@ -21,6 +35,6 @@ A **UmbrellA** usa um resumo da telemetria para conversar sobre o estado do rob�
 2. Combine com a equipe uma instância de testes do Adan-Stella, uma conta de operador e, para o app, um stream de câmera de bancada.
 3. Confira a conexão e os indicadores antes de testar controle com o equipamento. Faça o teste do protótipo com a equipe responsável.
 
-As versões linkadas são as consultadas para os guias. A confirmação dos commits apresentados na feira e as fotos da demonstração ainda estão pendentes no acervo. Para incluir esses materiais ou melhorar a documentação, siga o [guia de contribuição](../../../CONTRIBUTING.md).
+As versões linkadas são as consultadas para os guias. A confirmação dos commits usados na apresentação da feira ainda está pendente. Para incluir esses materiais ou melhorar a documentação, siga o [guia de contribuição](../../../CONTRIBUTING.md).
 
 [Voltar ao catálogo](../../../README.md)
