@@ -4,6 +4,20 @@ O **Tv Barão** transforma as TVs da escola em um **mural digital de comunicados
 
 A equipe que cuida dos avisos pode publicar pelo painel web ou pelo celular. A tela de exibição alterna os comunicados e mostra um letreiro no rodapé. Quando um aviso precisa de atenção por mais tempo, o app permite pausar a rotação ou fixar a mensagem na TV.
 
+## Prévia do site
+
+### Tela de exibição
+
+É a tela que fica aberta nas TVs da escola. A captura mostra o comunicado em destaque, o relógio e o letreiro de avisos no rodapé.
+
+![Tela da Tv Barão com um comunicado de boas-vindas, relógio e letreiro de avisos](imagens/tela-tv.png)
+
+### Painel de publicação
+
+É onde a equipe prepara os comunicados, escolhe o layout e a duração na TV e atualiza o letreiro. O painel também lista os avisos cadastrados.
+
+![Painel web da Tv Barão com formulário de comunicado, controle do letreiro e lista de avisos](imagens/painel-web.png)
+
 ## Componentes
 
 | Componente | Função | Código-fonte |

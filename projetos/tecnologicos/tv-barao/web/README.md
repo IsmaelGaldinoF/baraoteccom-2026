@@ -4,6 +4,8 @@ Aplicação React com Vite para gerenciar comunicados e exibi-los nas TVs da esc
 
 [Repositório original](https://github.com/gustavoluisx/projeto-tv-barao) · [Commit consultado](https://github.com/gustavoluisx/projeto-tv-barao/tree/a32b1efc10fd8de08cb098a631ab30e2bed885c5)
 
+Veja as capturas da tela de exibição e do painel na [prévia do site](../README.md#prévia-do-site).
+
 ## Telas e funções
 
 | Rota | O que faz |
