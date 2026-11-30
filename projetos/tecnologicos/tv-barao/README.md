@@ -1,27 +1,31 @@
 # Tv Barão
 
-O Tv Barão é um mural digital para os comunicados da escola. A equipe criou uma aplicação web para publicar avisos e exibi-los nas TVs, além de um aplicativo mobile para gerenciar os comunicados e controlar o que está no ar.
+Mural digital para os comunicados da escola. A equipe desenvolveu uma aplicação web para publicar avisos e exibi-los nas TVs, além de um aplicativo para administrar o conteúdo e controlar a exibição pelo celular.
 
 ## Componentes
 
-| Componente | O que faz | Código-fonte |
+| Componente | Função | Código-fonte |
 | --- | --- | --- |
-| [Aplicativo mobile](mobile/README.md) | Publica avisos e alertas, atualiza o letreiro e controla a exibição. Usa React Native e Expo. | [Ruivo022/tv-barao-mobile](https://github.com/Ruivo022/tv-barao-mobile) |
-| [Aplicação web](web/README.md) | Reúne o painel de gestão e a tela da TV. Usa React e Vite. | [gustavoluisx/projeto-tv-barao](https://github.com/gustavoluisx/projeto-tv-barao) |
+| [Aplicativo mobile](mobile/README.md) | Publica avisos com foto, atualiza o letreiro, mostra uma prévia e controla o aviso no ar. | [React Native e Expo](https://github.com/Ruivo022/tv-barao-mobile) · [commit consultado](https://github.com/Ruivo022/tv-barao-mobile/tree/b713d1ca2bdfecc474f3e229550ac66933419563) |
+| [Aplicação web](web/README.md) | Oferece um painel de publicação e uma tela de TV com rotação de avisos, relógio e letreiro. | [React e Vite](https://github.com/gustavoluisx/projeto-tv-barao) · [commit consultado](https://github.com/gustavoluisx/projeto-tv-barao/tree/a32b1efc10fd8de08cb098a631ab30e2bed885c5) |
 
 ## Como as partes se conectam
 
-O app e a web compartilham um projeto Supabase. O Auth gerencia o acesso às ferramentas de publicação. Os comunicados ficam na tabela `avisos`, e as imagens e os vídeos ficam no Storage. A TV usa o Realtime para receber comandos do app e informar qual aviso está exibindo.
+1. Uma pessoa autorizada entra pelo Supabase Auth e publica um aviso pelo painel ou pelo app. A publicação grava o conteúdo na tabela `avisos` e, quando há mídia enviada, a aplicação guarda o arquivo no Storage.
+2. A rota `/tv` consulta os avisos, alterna os conteúdos pela duração de cada item e apresenta o letreiro no rodapé.
+3. O celular envia comandos de controle pelo Supabase Realtime. A tela da TV informa o aviso ativo e o estado da exibição para manter a prévia do app atualizada.
 
-## Como continuar o projeto
+## Como rodar o conjunto
 
-1. Siga os guias da [web](web/README.md) e do [mobile](mobile/README.md). Cada página registra o commit consultado e os comandos do projeto.
-2. Peça à equipe responsável a configuração de um Supabase de testes, com contas de teste, estrutura do banco, Storage e permissões. As duas origens consultadas não incluem migrações para reproduzir esse ambiente.
-3. Valide o fluxo completo com um aviso fictício. Publique pelo painel ou pelo app, confira a tela da TV e teste o controle remoto.
-4. Use o repositório de origem do componente para propor mudanças de código. Para complementar esta documentação ou enviar materiais da feira, siga o [guia de contribuição do acervo](../../../CONTRIBUTING.md).
+1. Prepare um Supabase de desenvolvimento com a equipe responsável. Combine uma conta de testes, a estrutura da tabela, o bucket de mídia e as permissões de acesso. As origens consultadas não trazem migrações para recriar esse ambiente.
+2. Siga o [guia web](web/README.md) para instalar as dependências, iniciar o Vite e abrir `/panel` e `/tv`.
+3. Siga o [guia mobile](mobile/README.md) para instalar o app de desenvolvimento e apontá-lo para o mesmo Supabase.
+4. Publique um aviso de teste, confira a exibição na TV e teste o letreiro e o controle remoto. Os guias têm os comandos e os passos de verificação de cada componente.
 
-## Registro da feira
+## Como contribuir
 
-Os links registram os repositórios e as versões consultadas para esta documentação. A confirmação da versão exibida na feira e o envio dos materiais da apresentação ficam pendentes.
+Para alterações de código, use o repositório de origem do componente. Para corrigir a documentação ou incluir materiais da feira, siga o [guia de contribuição do acervo](../../../CONTRIBUTING.md).
+
+Os commits acima identificam as versões usadas para escrever estes guias. A confirmação do que foi apresentado na feira e o envio dos materiais da apresentação ficam pendentes.
 
 [Voltar ao catálogo](../../../README.md)
