@@ -27,6 +27,8 @@ O repositório reúne exemplos de bancada para detectar movimento com PIR e acom
 
 ## Como testar em bancada
 
+Veja os circuitos do PIR e do MQ-2 com Arduino Uno nos [diagramas dos sensores](../README.md#diagramas-dos-sensores).
+
 1. Prepare a placa ESP8266 com MicroPython e abra a conexão serial em uma ferramenta compatível. Para os exemplos do MQ-2, copie a biblioteca para a placa como `ads1015.py`.
 2. Como os arquivos de origem não têm extensão, salve o exemplo escolhido como `.py` no ESP8266. Para os testes em Arduino, salve o exemplo como `.ino` no Arduino IDE e selecione a placa correspondente.
 3. Confira a pinagem e os níveis elétricos dos módulos da bancada com a equipe. Teste o PIR e o ADS1015 separadamente e acompanhe as leituras no console antes de executar o exemplo combinado.

@@ -4,6 +4,22 @@ O **Segurança e Monitoramento Escolar** ajuda a equipe da escola a saber **onde
 
 O protótipo reúne um sensor PIR para movimento e um MQ-2 para leituras associadas à presença de gases ou fumaça. O painel web mostra os sensores e o histórico, e o app SchoolSafe permite consultar no celular a localização e o estado dos dispositivos. Os registros servem de apoio à avaliação pela equipe responsável.
 
+## Diagramas dos sensores
+
+Estas imagens ilustram os ensaios de bancada com Arduino Uno. O [guia de sensores e firmware](sensores/README.md) reúne os exemplos de bancada e descreve também a versão com ESP8266.
+
+### Sensor de movimento PIR
+
+O circuito mostra o sensor de movimento ligado ao Arduino Uno e um LED que pode indicar uma detecção durante o teste.
+
+![Diagrama de bancada com Arduino Uno, sensor de movimento PIR e LED](imagens/sensor-pir.png)
+
+### Sensor de gases e fumaça MQ-2
+
+O circuito mostra o módulo MQ-2 ligado ao Arduino Uno, com LEDs vermelho e verde para indicação visual e um buzzer para sinalização sonora.
+
+![Diagrama de bancada com Arduino Uno, módulo MQ-2, dois LEDs e buzzer](imagens/sensor-mq2.png)
+
 ## Componentes
 
 | Componente | Função | Código-fonte |
