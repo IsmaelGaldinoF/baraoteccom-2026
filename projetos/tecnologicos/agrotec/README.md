@@ -1,6 +1,14 @@
 # Agrotec
 
-Projeto de robótica aplicada ao campo. No software da equipe, o protótipo aparece como **robô do Projeto Éden**. O painel web acompanha o estado do robô, e o aplicativo Ventol reúne a câmera, os indicadores e os controles de operação.
+O **Agrotec** é uma proposta de **robô de plantio automático**. A ideia é que o robô percorra a área de cultivo com uma semeadora acoplada e deposite as sementes ao longo do trajeto. Assim, o operador pode acompanhar a operação sem precisar colocar cada semente no solo manualmente. Nos repositórios da equipe, o protótipo aparece como **robô do Projeto Éden**.
+
+## Como o plantio deve funcionar
+
+1. **Percorrer a linha de plantio.** A base móvel leva a semeadora pelo terreno. O reboque articulado liga o mecanismo de plantio ao robô.
+2. **Depositar as sementes.** A semeadora é a parte que deve liberar as sementes no solo à medida que o robô avança. A meta é coordenar o deslocamento e a liberação para obter um espaçamento regular.
+3. **Acompanhar a operação.** A câmera frontal e o sensor ultrassônico ajudam a observar o trajeto e medir distâncias. O painel Continuum-Eve mostra os dados recebidos do robô, e o app Ventol reúne a câmera e os controles remotos.
+
+Os repositórios consultados documentam o monitoramento e a operação remota. A validação do ciclo completo de semeadura automática, incluindo a regularidade do espaçamento, ainda depende de teste com o protótipo físico.
 
 ## Modelo 3D do robô
 
