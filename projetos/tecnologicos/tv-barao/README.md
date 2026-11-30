@@ -1,6 +1,8 @@
 # Tv Barão
 
-Mural digital para os comunicados da escola. A equipe desenvolveu uma aplicação web para publicar avisos e exibi-los nas TVs, além de um aplicativo para administrar o conteúdo e controlar a exibição pelo celular.
+O **Tv Barão** transforma as TVs da escola em um **mural digital de comunicados**. Ele leva avisos sobre atividades, eventos e mudanças de rotina aos pontos de circulação, para que estudantes, professores e funcionários vejam informações da escola durante o dia.
+
+A equipe que cuida dos avisos pode publicar pelo painel web ou pelo celular. A tela de exibição alterna os comunicados e mostra um letreiro no rodapé. Quando um aviso precisa de atenção por mais tempo, o app permite pausar a rotação ou fixar a mensagem na TV.
 
 ## Componentes
 

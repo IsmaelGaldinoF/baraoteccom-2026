@@ -1,6 +1,8 @@
 # irrigatech
 
-O **irrigatech** automatiza a irrigação de um cultivo. O ESP8266 mede a umidade em três pontos do solo, calcula a média e aciona uma bomba de água quando o resultado fica abaixo de **35%**. Em vez de manter a bomba ligada, o firmware libera água em pulsos curtos e mede o solo de novo após cada pausa de absorção. Um sensor de luz complementa as leituras enviadas para monitoramento.
+O **irrigatech** ajuda quem cuida de um cultivo a decidir **quando o solo precisa de água**. Em vez de regar sempre pelo relógio, o sistema decide a partir da umidade medida em três pontos. Isso permite reagir quando o solo seca e evitar regas quando a umidade já está suficiente.
+
+No protótipo, o ESP8266 calcula a média dos três sensores. Se ela ficar abaixo de **35%**, ele aciona a bomba em pulsos curtos, espera a água ser absorvida e mede de novo. O sensor de luz complementa a leitura do ambiente. O aplicativo permite acompanhar dados e cadastrar plantas, enquanto o site apresenta uma demonstração com dados simulados.
 
 ## Como funciona a irrigação automática
 

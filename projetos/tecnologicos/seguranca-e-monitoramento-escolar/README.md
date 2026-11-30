@@ -1,6 +1,8 @@
 # Segurança e Monitoramento Escolar
 
-Projeto de monitoramento de ambientes escolares. O painel web e o app SchoolSafe apresentam sensores, leituras e registros. O código de bancada demonstra a leitura de movimento e a resposta do sensor de gases e fumaça.
+O **Segurança e Monitoramento Escolar** ajuda a equipe da escola a saber **onde ocorreu uma leitura e o que o sensor registrou**. Em um espaço com várias áreas, essa informação ajuda a decidir onde verificar uma ocorrência e a consultar o histórico depois.
+
+O protótipo reúne um sensor PIR para movimento e um MQ-2 para leituras associadas à presença de gases ou fumaça. O painel web mostra os sensores e o histórico, e o app SchoolSafe permite consultar no celular a localização e o estado dos dispositivos. Os registros servem de apoio à avaliação pela equipe responsável.
 
 ## Componentes
 

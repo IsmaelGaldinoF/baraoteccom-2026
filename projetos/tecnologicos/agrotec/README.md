@@ -1,6 +1,8 @@
 # Agrotec
 
-O **Agrotec** é uma proposta de **robô de plantio automático**. A ideia é que o robô percorra a área de cultivo com uma semeadora acoplada e deposite as sementes ao longo do trajeto. Assim, o operador pode acompanhar a operação sem precisar colocar cada semente no solo manualmente. Nos repositórios da equipe, o protótipo aparece como **robô do Projeto Éden**.
+O **Agrotec** é uma proposta de **robô de plantio automático** para reduzir a repetição de depositar sementes uma a uma. A ideia é que o robô se desloque pela área de cultivo com uma semeadora acoplada. Ao coordenar a liberação das sementes com o avanço, o projeto busca manter um espaçamento mais regular ao longo da linha de plantio.
+
+Para quem opera o protótipo, a câmera e a telemetria ajudam a acompanhar o percurso, enquanto o painel e o app oferecem controle remoto. O robô aparece nos repositórios da equipe como **Projeto Éden**.
 
 ## Como o plantio deve funcionar
 

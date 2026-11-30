@@ -1,13 +1,17 @@
 # Marketing (Evento)
 
-## O que a equipe realizou
+O **Marketing da Baraoteccom** é a frente de comunicação da feira. Serve para orientar quem vai participar e tornar visível o trabalho dos estudantes. Para uma família ou um convidado, uma divulgação precisa responder a perguntas simples, como quando é a feira, onde ir e o que será apresentado.
 
-Aguardando o relato da equipe sobre sua atuação na feira.
+## Como esse trabalho apoia a feira
 
-## Materiais
+- **Antes da feira**, organiza as informações de serviço, a linguagem dos convites e os canais usados para divulgar a programação.
+- **Durante a feira**, ajuda o público a se orientar pela programação e a encontrar as apresentações.
+- **Depois da feira**, os registros e as peças podem servir de referência para divulgar os projetos e planejar a próxima edição.
 
-Aguardando os materiais da feira. Registre, se disponíveis, plano de divulgação, calendário, peças, arquivos editáveis e resultados disponíveis.
+Essas são as funções da frente de Marketing. As peças e o relato da equipe vão mostrar quais ações foram realizadas na edição de 2026.
 
-## Como reaproveitar o trabalho
+## Materiais a reunir
 
-Registre canais utilizados, prazos e aprendizados para uma próxima edição.
+Plano de divulgação, calendário, peças e arquivos editáveis, canais utilizados e resultados disponíveis. Com esses materiais, a próxima turma poderá atualizar datas e formatos e entender quais escolhas ajudaram a alcançar o público.
+
+[Voltar ao catálogo](../../../README.md)
