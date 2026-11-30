@@ -22,7 +22,7 @@ O diagrama ilustra o conjunto e o fluxo da irrigação. Para montar a bancada, c
 | **Aplicativo mobile** | Consulta leituras de umidade e luz no Supabase e permite cadastrar plantas. Os controles na interface da versão consultada simulam o acionamento. | [Guia mobile](mobile/README.md) · [Repositório original](https://github.com/Eli0708-bit/IrrigaTechApp) · [commit consultado](https://github.com/Eli0708-bit/IrrigaTechApp/tree/03b05563bff418c496a250e262ce21f4154fa5ed) |
 | **Site** | Apresenta o projeto e oferece um painel demonstrativo com uma API de dados simulados. | [Guia web](web/README.md) · [Repositório original](https://github.com/brunosilvavieira1901/projeto-irrigacao-2026) · [commit consultado](https://github.com/brunosilvavieira1901/projeto-irrigacao-2026/tree/ae2a01cbc5c942d9414b65689bfe547b34e55a1c) |
 
-O acionamento da bomba acontece no ESP8266. Para comprovar o fluxo de dados até o app, falta identificar e testar o servidor Python que recebe as leituras e as encaminha ao Supabase. O site demonstrativo usa sua própria API Express.
+O acionamento da bomba acontece no ESP8266. Para comprovar o fluxo de dados até o app, falta obter o código do servidor Python e confirmar se ele grava as leituras no Supabase. O site demonstrativo usa sua própria API Express.
 
 ## Como testar o firmware
 
